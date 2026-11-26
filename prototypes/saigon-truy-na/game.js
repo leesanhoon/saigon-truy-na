@@ -35,7 +35,7 @@ function reset() {
   };
   // a motorbike waiting next to you, more bikes parked on sidewalks, cars in the lots
   const st = PLACES.start;
-  S.vehicles.push(makeVehicle('bike', st.x + 20, st.y - 2, -Math.PI / 2, { parked: true, rider: null, pillion: null, color: '#c0392b' }));
+  S.vehicles.push(makeVehicle('bike', st.x + 20, st.y - 2, 0, { parked: true, rider: null, pillion: null, color: '#c0392b' }));
   for (let i = 0; i < tune.parked_count; i++) {
     const b = blocks[Math.floor(rng() * blocks.length)];
     if (b.kind !== 'normal' && b.kind !== 'backpack') continue;
