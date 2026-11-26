@@ -1,0 +1,50 @@
+time	2026-11-26 16:50:38
+keep	lines	0	pinned	0
+briefword	top-down	shown	evidence/play.png
+checklist	L1	unlisted	-	Look: 2D nhìn thẳng từ trên xuống, màu nắng Sài Gòn: mái nhà ống đủ màu, bồn nước inox trên mái, vỉa hè gạch, hàng cây, xe máy đông nghịt với nón bảo hiểm; công trình nổi tiếng vẽ cách điệu (Chợ Bến Thành, Nhà thờ Đức Bà, tháp Bitexco, sông Sài Gòn). Mọi nhân vật và xe vẽ bằng code, không emoji. *(provisional)*	
+checklist	L2	unlisted	-	References: ý tưởng thể loại GTA (thế giới mở, cướp xe, mức truy nã, phi vụ) — không chép nhân vật, bản đồ, tên hay nhiệm vụ của GTA. *(you said)*	
+checklist	L3	unlisted	-	View: 2D · Camera: nhìn từ trên xuống, bám theo người chơi và nhìn trước theo hướng chạy. *(provisional)*	
+checklist	F1	unlisted	-	Thành phố Quận 1 có tên đường thật, hẻm chỉ xe máy qua được, sông Sài Gòn, công trình nổi tiếng	
+checklist	F2	unlisted	-	Đi bộ, lên/cướp bất kỳ xe nào: xe máy, ô tô, taxi, xe buýt, xe cảnh sát, siêu xe; lái có thắng tay drift	
+checklist	F3	unlisted	-	Giao thông đông xe máy chạy bên phải, dừng và bóp còi khi bị chặn; người đi bộ trên vỉa hè	
+checklist	F4	unlisted	-	Mức truy nã 5 sao, xe cảnh sát đuổi, vùng tìm kiếm, bị bắt	
+checklist	F5	unlisted	-	Xe hư hỏng, bốc khói, cháy nổ; máu người chơi, nhập viện	
+checklist	F6	unlisted	-	5 phi vụ: giao hàng, chở khách, đua giờ, cắt đuôi, cướp siêu xe	
+checklist	F7	unlisted	-	HUD: tiền, sao, máu, bản đồ nhỏ, tên đường, mục tiêu và mũi tên chỉ hướng	
+checklist	F8	unlisted	-	Phím ảo cho điện thoại	
+checklist	S1	unlisted	-	mức truy nã và cảnh sát · in the slice *(guessed)*	
+checklist	S2	unlisted	-	phi vụ · in the slice *(guessed)*	
+checklist	M1	unlisted	-	Bạn đứng ở vỉa hè cạnh Chợ Bến Thành, xe máy đậu sẵn bên cạnh, xe cộ chạy ầm ầm.	
+checklist	M2	unlisted	-	Ấn F lên xe, chạy vào vòng vàng gần đó: Cô Ba nhờ giao bánh mì.	
+checklist	M3	unlisted	-	Chạy giao trong thời gian giới hạn, len qua dòng xe máy, nhận tiền thưởng đầu tiên.	
+checklist	C1	unlisted	-	Từ phi vụ 1 đã có đồng hồ đếm ngược trong dòng xe đông.	
+checklist	C2	unlisted	-	Tông người đi đường hay cướp xe trước mặt cảnh sát thì có sao truy nã; sao càng nhiều càng nhiều xe cảnh sát đuổi, chậm lại cạnh cảnh sát là bị bắt (mất tiền).	
+checklist	C3	unlisted	-	Phi vụ 3 đua giờ quanh Quận 1, phi vụ 4 bị 3 sao ngay từ đầu, phi vụ 5 phải cướp siêu xe và cắt đuôi rồi mới được vào gara.	
+browser	HeadlessChrome/158.0.8127.18
+scene	play	0	title
+scene	play	1	play
+digits	log	bold 16px "Segoe UI", Roboto, "Helvetica Neue", Arial, "DejaVu Sans", sans-serif	tabular	0
+digits	log	21px "Segoe UI", Roboto, "Helvetica Neue", Arial, "DejaVu Sans", sans-serif	tabular	0
+digits	log	bold 10px "Segoe UI", Roboto, "Helvetica Neue", Arial, "DejaVu Sans", sans-serif	tabular	0
+digits	log	bold 28px "Segoe UI", Roboto, "Helvetica Neue", Arial, "DejaVu Sans", sans-serif	tabular	0
+digits	log	bold 19px "Segoe UI", Roboto, "Helvetica Neue", Arial, "DejaVu Sans", sans-serif	tabular	0
+measure	step-time	play	1.900	13.200	312
+lane	play	stop	5.2	989
+uncaught	play	0
+text	play	canvas	754,586,768,607	39.0	15.48	inside	1
+text	play	canvas	671,480,729,499	26.0	5.96	inside	Lê Lợi
+text	play	canvas	359,64,376,245	26.0	7.53	inside	Nam Kỳ Khởi Nghĩa
+text	play	canvas	1025,119,1039,190	26.0	7.15	inside	Pasteur
+text	play	canvas	107,113,113,121	15.0	11.31	inside	1
+text	play	canvas	150,67,156,73	15.0	15.13	inside	+
+text	play	canvas	96,20,105,29	18.0	18.60	inside	B
+text	play	canvas	27,205,77,220	22.5	19.58	inside	Lê Lợi
+text	play	canvas	1140,18,1266,38	37.5	12.87	inside	200.000 đ
+text	play	canvas	1065,87,1094,98	19.5	19.66	inside	Máu
+text	play	canvas	1042,110,1095,124	19.5	19.66	inside	Xe máy
+text	play	canvas	1215,134,1265,146	22.5	15.94	inside	0 km/h
+text	play	canvas	466,24,815,43	25.5	16.02	inside	Phi vụ 1/5: tới vòng vàng 1 trên bản đồ
+text	play	canvas	448,695,833,711	19.5	6.81	inside	P: dừng · M: tiếng · F: lên/xuống xe · Space: thắng tay · H:
+screen	play	drawn
+shot	play	prototypes/saigon-truy-na/evidence/play.png
+responds	changed	34

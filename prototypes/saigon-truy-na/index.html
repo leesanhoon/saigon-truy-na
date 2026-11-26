@@ -1,0 +1,50 @@
+<!doctype html>
+<!-- PROTOTYPE - NOT FOR PRODUCTION -->
+<!-- Question: Một game thế giới mở kiểu GTA, nhìn từ trên xuống, bối cảnh Sài Gòn, chơi trên web có vui không? -->
+<!-- Date: 2026-11-26 -->
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e16">
+<title>Sài Gòn Truy Nã</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0e16; }
+  body { font-variant-numeric: tabular-nums; user-select: none; -webkit-user-select: none; touch-action: none; -webkit-tap-highlight-color: transparent; }
+  canvas { display: block; }
+  #touch { display: none; position: fixed; inset: 0; pointer-events: none;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  #stickzone { position: absolute; left: 0; bottom: 0; width: 50%; height: 60%; pointer-events: auto; }
+  #stickbase { display: none; position: absolute; width: 120px; height: 120px; border-radius: 50%;
+    background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.35); }
+  #knob { position: absolute; left: 35px; top: 35px; width: 50px; height: 50px; border-radius: 50%;
+    background: rgba(255,255,255,0.55); }
+  #btns { position: absolute; right: 16px; bottom: 16px; display: grid; grid-template-columns: repeat(2, 78px);
+    gap: 12px; pointer-events: auto; }
+  .b { height: 64px; border-radius: 32px; display: flex; align-items: center; justify-content: center;
+    background: rgba(10,12,18,0.72); color: #fff; font-weight: bold; font-size: 15px; border: 2px solid rgba(255,255,255,0.4); }
+  .b.on { background: rgba(255,210,58,0.85); color: #000; }
+  .b.big { background: rgba(255,210,58,0.85); color: #000; }
+  #pausebtn { position: absolute; left: 50%; transform: translateX(-50%); top: 56px; pointer-events: auto;
+    width: 70px; height: 40px; border-radius: 20px; font-size: 15px; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="touch">
+  <div id="stickzone"><div id="stickbase"><div id="knob"></div></div></div>
+  <div class="b" id="pausebtn" data-code="KeyP">Dừng</div>
+  <div id="btns">
+    <div class="b" data-code="KeyH">Còi</div>
+    <div class="b" data-code="KeyM">Tiếng</div>
+    <div class="b" data-code="Space">Thắng</div>
+    <div class="b big" data-code="KeyF">LÊN XE</div>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="core.js"></script>
+<script src="world.js"></script>
+<script src="entities.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
